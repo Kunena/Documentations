@@ -27,7 +27,13 @@ CHROME = os.environ.get("CHROME") or next(
     (p for p in [r"C:\Program Files\Google\Chrome\Application\chrome.exe", "/usr/bin/google-chrome",
                  "/usr/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"] if os.path.exists(p)),
     "chrome")
-PORT = 9334
+def _free_port():
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
+PORT = _free_port()
 
 
 class WebSocket:
