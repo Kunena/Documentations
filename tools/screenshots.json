@@ -1,0 +1,12 @@
+{
+  "comment": "Screenshots of the documentation, taken as a guest from a test site with Kunena and test data only. Paths are relative to the root of the documentation; url is relative to the site given with --site.",
+  "defaults": { "selector": "#kunena", "width": 1100, "pad": 0, "hide": "img[src*=\"/ranks/\"]" },
+  "shots": [
+    { "url": "index.php/forum/index", "out": "manual/frontend/images/forum-index.png" },
+    { "url": "index.php/forum/sub1", "out": "manual/frontend/images/forum-category.png" },
+    { "url": "index.php/forum/sub1/9-which-template-do-you-use", "out": "manual/frontend/images/forum-topic.png" },
+    { "url": "index.php/forum/user/796-admin", "out": "manual/frontend/images/forum-profile.png" },
+    { "url": "index.php/forum/99999-nothing", "out": "troubleshooting/images/kunena-404.png" },
+    { "url": "index.php/forum/index", "out": "themes/images/agora-index.png" }
+  ]
+}
