@@ -17,4 +17,4 @@ Prune Categories removes the topics without new posts for a given number of days
   permanently
 - Click **Prune**
 
-![](images/prune.jpg)
+![Prune Categories](images/tool-prune.webp)

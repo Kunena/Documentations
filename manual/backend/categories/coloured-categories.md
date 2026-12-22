@@ -21,8 +21,6 @@ The Aurelia template has these pre-defined colours:
 - -pink
 - -green
 
-![](images/css_class_suffix.png)
-
 > [!NOTE]
 > The Agora template (the default of a new Kunena 8.0 install) has no pre-defined colours: define your own as below.
 

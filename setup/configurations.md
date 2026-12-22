@@ -31,7 +31,7 @@ There is no button to restore the defaults: set an option back by hand to the va
 
 The tabs and their options, with the default value of a new installation.
 
-### Global
+### Main Options
 
 **Basic settings**
 
@@ -298,7 +298,7 @@ They override the menu items Kunena uses for its links. Leave them empty unless 
 
 ## Options in Kunena 8.0
 
-Kunena 8.0 regroups the same options into smaller sections and adds new ones. The defaults of the options which already
+Kunena 8.0 regroups the same options into smaller sections and adds new ones. Only *Use Oldstyle Titles* (RSS) is gone. The defaults of the options which already
 existed in 7.1 have not changed. The sections and their groups:
 
 | Heading | Section | Groups |
@@ -329,7 +329,8 @@ Some options moved, for example:
 - Thank You, Karma, Favorites, private messages and polls: ***Community***.
 - Display User Name became **Name of a user** (***Users and profiles -> Names***).
 
-New options of 8.0 include: Category id in the alias, Unique topic subjects, Redirect deleted topics with 410 Gone, Show
+New options of 8.0 include: Category id in the alias, Unique topic subjects, Redirect deleted topics with 410 Gone,
+Structured data for the search engines, Open Graph and X card tags, Show
 Moderators in Topic View, Use the mail templates of Joomla, Extra e-mail headers, Digest e-mails, E-mail to mentioned users,
 Popup notifications, Enable Drafts, Tag topics (Joomla Tags), Edit history, Close inactive topics after (days), Lock topics
 with a reason, Authors can lock their own topics, Accepted answers, Enable Markdown, Enable HTML, Own domains, the Spotify,

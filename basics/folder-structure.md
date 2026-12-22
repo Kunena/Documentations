@@ -27,7 +27,7 @@ Kunena also uses the cache and log folders of Joomla.
 
 > [!WARNING]
 > Do not change the files of Kunena: an update replaces them and your changes are lost. Use
-> [template overrides](../faq/template-overrides.md) or plugins instead.
+> [template overrides](../custom-adjustments/template-overrides.md) or plugins instead.
 
 ## /administrator/components/com_kunena
 
@@ -61,8 +61,9 @@ The files of the forum which the browser loads, and the files of the users:
 
 ## /plugins/kunena
 
-The Kunena plugins: the integration with Joomla, Community Builder, EasySocial, JomSocial, UddeIM, Gravatar... (see
-**Components > Kunena Forum > Plugins**). The plugins of other developers for Kunena are installed here too.
+The Kunena plugins: the integration with Joomla, Gravatar, Smart Search... (see **Components > Kunena Forum > Plugins**). In
+Kunena 7.1 the plugins for Community Builder, JomSocial, EasySocial, EasyBlog and UddeIM are here too; since Kunena 8.0 they are
+add-ons. Add-ons and plugins of other developers for Kunena are installed in the same folder.
 
 ## The other plugin folders
 

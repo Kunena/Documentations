@@ -5,23 +5,17 @@ source: https://www.kunena.org/docs/en/hosting
 
 # Hosting
 
-### Chapter 7
-
 Kunena runs inside Joomla: a host which runs a current Joomla site well can also run Kunena. This page lists what your host needs for Kunena 7.1 and 8.0. The installer of Kunena checks the versions and stops if they are too old.
 
 ## Requirements
 
-| | Kunena 7.1 | Kunena 8.0 (beta) |
-|---|---|---|
-| Joomla | 5.4.12 or later, or 6 (6.0.4, 6.1.4, 6.2.2 or later) | 6.2.2 or later |
-| PHP | 8.3 or later | 8.4.1 or later |
-| MySQL | 8.0.16 or later | 8.0.16 or later |
-| MariaDB | 10.4 or later | 10.6 or later |
-| PHP extensions | dom, fileinfo, gd, json, mbstring, pcre, SimpleXML | the same |
+The versions of Joomla, PHP and the database which Kunena 7.1 and 8.0 need, and the PHP extensions, are in
+[Requirements](../basics/requirements/README.md). For a host the important points are:
 
+- **PHP 8.4 or later** runs both Kunena 7.1 and Kunena 8.0.
 - Kunena needs **MySQL or MariaDB**. Joomla also runs on PostgreSQL, but Kunena does not.
-- Use the latest release of your versions of Joomla and PHP: the installer recommends newer versions than the minimums above.
-- Kunena 6 and older are no longer supported. See [Requirements](../basics/requirements/README.md) for the details per version.
+- Use the latest release of your versions of Joomla and PHP: the installer recommends newer versions than the minimums.
+- Kunena 6.4 is supported until 31 December 2026; older versions are no longer supported.
 
 ## Web server
 

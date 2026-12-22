@@ -13,25 +13,17 @@ kept when you upgrade Kunena.
 
 - In the backend, go to ***System -> Manage -> Language Overrides***.
 
-![](images/language.png)
-
----
-
 1. In the filter, select your language and the client: *Site* for the texts of the forum, *Administrator* for the texts
    of the backend.
 2. Click **New**.
 
-![](images/filter.png)
-
----
+![The list of the language overrides](images/overrides.webp)
 
 1. Under **Search text you want to change**, search for the text (search for *Value*) or for the key (search for
    *Constant*).
 2. Click the search result. Its key and text are copied into the form on the left.
 3. Change the **Text**.
 4. Click **Save & Close**.
-
-![](images/overwrite.png)
 
 > [!TIP]
 > If you know the language key, type it directly into the field **Language Constant**.

@@ -10,6 +10,7 @@ Have you ever wondered about the internal codenames of Kunena? Here is a complet
 ## Kunena 8.0
 
 - K 8.0 [Beta1] 2026-12-02
+- K 8.0 [RC1] 2026-12-21
 
 ## Kunena 7.1
 
@@ -22,6 +23,7 @@ Have you ever wondered about the internal codenames of Kunena? Here is a complet
 - K 7.1 Macellara 2026-10-31
 - K 7.1.1 Cupramontana 2026-11-10
 - K 7.1.2 Outeiro 2026-12-08
+- K 7.1.3 Tirteafuera 2026-12-21
 
 ## Kunena 7.0
 
@@ -73,6 +75,8 @@ Have you ever wondered about the internal codenames of Kunena? Here is a complet
 - K 6.4.17 Cicerale 2026-11-10
 - K 6.4.18 Alcollarín 2026-11-19
 - K 6.4.19 Carneiros 2026-12-08
+- K 6.4.20 Zarafa 2026-12-19
+- K 6.4.21 Racalmuto 2026-12-21
 
 ## Kunena 6.3
 

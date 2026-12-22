@@ -5,6 +5,8 @@ source: https://www.kunena.org/docs/en/setup
 
 # Setup the forum
 
-### Chapter 2
+After the [installation](../basics/installation/README.md), the forum is ready to use. In this chapter you make it your own.
 
-In **Kunena**, setting up a forum is easy. Find out how to create and organize your forum quickly and intuitively.
+- [Sections & Categories](sections-categories.md): the structure of the forum, and who may read and write where.
+- [Configurations](configurations.md): all the settings of the forum, with their defaults.
+- [Public Write Access](public-write-access.md): let guests post.

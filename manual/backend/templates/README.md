@@ -10,7 +10,7 @@ source: https://www.kunena.org/docs/en/manual/backend/templates
 This view lists the installed Kunena templates. The toolbar buttons:
 
 - **Default**: makes the selected template the template of the forum.
-- **Edit**: the settings of the template (colours, icons, editor, layout options).
+- **Edit**: the settings of the template, see [Template Settings](edit-template-settings.md).
 - **Edit CSS** and **Edit SCSS**: your own styles, see [Edit CSS](edit-css.md) and [Edit SCSS](edit-scss.md).
 - **New Template**: installs a template, see [Add Template](add-template.md).
 - **Restore**: puts the settings of the template back to their defaults.

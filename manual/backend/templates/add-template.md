@@ -5,7 +5,12 @@ source: https://www.kunena.org/docs/en/manual/backend/templates/add-template
 
 # Add Template
 
-To install a new Kunena template, download its package first: Kunena templates cannot be installed from a URL.
+> [!K80]
+> In Kunena 8.0 the Templates view also lists the templates of kunena.org for your version, under **Available templates**, and
+> installs one with a click: see
+> [Install extensions and templates](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/features/install-extensions.md).
+
+To install a template from a file, download its package first. A Kunena template is not installed with the installer of Joomla.
 
 ### Install a template
 
@@ -18,4 +23,4 @@ To install a new Kunena template, download its package first: Kunena templates c
 - Click **Upload File & Install**
 - Select the new template and click **Default** to use it
 
-![](images/install_template.png)
+![The button New Template](images/templates.webp)

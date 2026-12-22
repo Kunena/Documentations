@@ -24,6 +24,8 @@ open a pull request. Report a problem with a page as an [issue](https://github.c
   ```
 
   `order` sorts the pages of a folder; `title` and `icon` are optional.
+- Kunena opens some of these pages with its **Help** buttons (`docs.kunena.org/en/<path>` in the code): do not move or delete them
+  without a change there.
 - Link to another page with its relative path to the `.md` file: `[Requirements](../requirements/README.md)`.
 - Notes: `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, `> [!CAUTION]`.
 - Text for one version of Kunena only: `> [!K71]` or `> [!K80]`. The website shows them as boxes, and visitors can choose

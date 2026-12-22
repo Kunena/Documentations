@@ -17,8 +17,6 @@ source: https://www.kunena.org/docs/en/manual/backend/dashboard/options
 
 The tab **Permissions** sets which Joomla user groups may manage Kunena.
 
-![](images/options_m332.png)
-
 The user group **Super Users** has:
 
 1. *Configure ACL & Options*
@@ -28,7 +26,7 @@ The user group **Administrator** has: *Access Administration Interface*
 
 All other user groups have **no access**.
 
-![](images/acl_b2.png)
+![The permissions of the group Administrator](images/permissions.webp)
 
 > [!WARNING]
 > Do not change these settings, unless you want an administrator group only for Kunena (see

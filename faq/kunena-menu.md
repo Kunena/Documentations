@@ -11,11 +11,9 @@ You choose which page people see first when they open the forum.
 
 Step 1) Go to **Menus > Kunena Menu** and open the menu item **Forum**.
 
-![](images/edit_menu_item.png)
+![The menu items of the Kunena Menu](images/menu-items.webp)
 
 Step 2) Change **Default Menu Item**, for example to *Index* or *Recent Topics*.
-
-![](images/change_default.png)
 
 ---
 

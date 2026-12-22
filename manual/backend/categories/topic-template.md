@@ -10,13 +10,11 @@ source: https://www.kunena.org/docs/en/manual/backend/categories/topic-template
 The topic template is a text that is put in the editor when a user creates a new topic in this category. The user completes
 it. You can use BBCode.
 
-### Example: this text goes to the editor when a new topic is created
+### Example
 
-![](images/topic_template.png)
+![The field Topic Template](images/topic-template.webp)
 
-### Result
-
-![](images/template_text.png)
+A new topic in this category starts with this text in the editor.
 
 > [!NOTE]
 > If the user switches to another category in the form, Kunena asks whether to replace the text or keep it.

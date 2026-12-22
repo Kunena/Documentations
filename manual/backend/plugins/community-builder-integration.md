@@ -1,6 +1,5 @@
 ---
 order: 2
-source: https://www.kunena.org/docs/en/manual/backend/plugins/community-builder-integration
 ---
 
 # Community Builder Integration
@@ -11,6 +10,13 @@ source: https://www.kunena.org/docs/en/manual/backend/plugins/community-builder-
 
 > [!NOTE]
 > Enable this plugin only if Community Builder is installed.
+
+> [!K71]
+> The plugin is in the package of Kunena 7.1.
+
+> [!K80]
+> Since Kunena 8.0 the plugin is an add-on, which you install yourself: see
+> [Add-ons for other extensions](README.md#add-ons-for-other-extensions). It needs Community Builder 2.12 or later.
 
 #### Details
 
@@ -26,3 +32,5 @@ Status - default: Disabled. Access - default: Public
 | Enable Community Builder Avatars | Yes |
 | Enable Community Builder Profiles | Yes |
 | Enable Private Messages | Yes |
+
+![The settings of the plugin](images/community-builder-settings.webp)

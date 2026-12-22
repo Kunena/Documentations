@@ -11,7 +11,7 @@ This view lists all the sections and categories of the forum. Create a category 
 clicking its name. The **Actions** menu publishes, unpublishes, moves (**Batch**) or deletes (**Delete Category**) the selected
 categories. Deleting a category also deletes its topics and messages.
 
-![](images/category_list_223.png)
+![The list of the categories](images/categories.webp)
 
 - [New Section/Category](new-section-category.md)
 - [Edit Section/Category](edit-section-category.md): the display settings of the category index

@@ -9,7 +9,7 @@ source: https://www.kunena.org/docs/en/faq/change-user-colors
 
 Kunena shows the names of the users in the colour of their type: administrator, global moderator, moderator, user, guest,
 banned and blocked. You can change these colours in the file `custom.scss` of your Kunena template (see
-[Edit SCSS](edit-scss2.md)): **Components > Kunena Forum > Templates**, tick your template, click **Edit SCSS**, then open
+[Edit SCSS](../manual/backend/templates/edit-scss.md)): **Components > Kunena Forum > Templates**, tick your template, click **Edit SCSS**, then open
 `custom.scss`.
 
 Add these rules, with your own colours:

@@ -16,14 +16,12 @@ Kunena Discuss (the plugin *Content - Kunena Discuss*) is a separately installed
    Kunena version (7.1 or 8.0).
 2. Install it with ***System -> Install -> Extensions***.
 3. Go to ***System -> Manage -> Plugins***, find **Content - Kunena Discuss** and enable it.
-4. Click the plugin name to set its options (shown in the picture).
+4. Click the plugin name to set its options.
 
 The main options: where the discussion is shown (front page, blog pages, articles, other pages), the number of posts shown
 (**Limit Posts**), the quick reply, **Create Topic on** (*First Reply* or *First Visit*), and the category mapping below.
 With **Allow Custom Topics**, the tag `{kunena_discuss:#}` in an article links it to the existing topic `#`;
 `{kunena_discuss:0}` turns the discussion off for that article.
-
-![](images/discuss_configuration.png)
 
 ### Joomla to Kunena category mapping
 

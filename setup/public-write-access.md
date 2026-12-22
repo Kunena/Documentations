@@ -30,8 +30,6 @@ Two settings are needed: one in the configuration, one in each category where gu
    Hold *Ctrl* (or *Cmd* on a Mac) to select a group without losing the groups already selected. These two lists are not
    shown for a section, because nobody can post in a section.
 
-![](images/public_access.png)
-
 The category must also be visible to guests: its **Access Level** (or **Primary User Group**) must include them, see
 [Sections & Categories](sections-categories.md).
 

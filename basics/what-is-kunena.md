@@ -9,7 +9,7 @@ source: https://www.kunena.org/docs/en/basics/what-is-kunena
 
 **Kunena** is a **forum** component for **Joomla**. Integrating a forum into Joomla has always been possible but was never very easy, often involving the use of bridge extensions to connect Joomla to well-established, free-standing web-based forum products. Kunena is a native Joomla extension: it uses the users, the access levels, the menus and the templates of Joomla.
 
-The current stable version is Kunena 7.1, for Joomla 5.4 and Joomla 6. Kunena 8.0, for Joomla 6, is in beta: see [What is new in Kunena 8.0](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/README.md). Kunena 6 and older are no longer supported. Kunena is free software under the GNU General Public License.
+The current stable version is Kunena 7.1, for Joomla 5.4 and Joomla 6. Kunena 8.0, for Joomla 6, has a release candidate: see [What is new in Kunena 8.0](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/README.md). Kunena 6 and older are no longer supported. Kunena is free software under the GNU General Public License.
 
 ## Name
 

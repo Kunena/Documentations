@@ -9,8 +9,6 @@ source: https://www.kunena.org/docs/en/manual/backend/users
 
 The list of all users of the forum, with their e-mail, IP, rank, signature and status. You can search and filter the list.
 
-![](images/users_gf33.png)
-
 #### Toolbar
 
 - **Edit**: edits one user (see [Edit User](edit-user.md)). You can also click the user name.

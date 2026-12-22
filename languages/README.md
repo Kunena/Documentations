@@ -5,6 +5,9 @@ source: https://www.kunena.org/docs/en/languages
 
 # Languages
 
-### Chapter 4
+Kunena is translated into more than 60 languages.
 
-In this chapter we will cover everything that has to do with the languages.
+- [Install Languages](install-languages.md): the forum in your language.
+- [Language Overrides](language-overrides.md): change a word or a sentence of Kunena.
+- [Translating Kunena](translating-kunena.md): help with the translations on Crowdin.
+- [Language Files](language-files.md): where the texts are.

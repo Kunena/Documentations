@@ -45,4 +45,15 @@ in **Components > Kunena Forum > Configuration**:
 
 It only works together with the SEF URLs of Joomla.
 
-See also [Google search improvements](google-search-improvements.md).
+### What Kunena does for the search engines
+
+- The index, the categories, the topics and the lists of topics have a canonical link to their main address.
+- The pages which do not belong in a search engine (the forms to post and edit, the search results, the unread topics...) have
+  `noindex`.
+
+> [!K80]
+> Kunena 8.0 also gives Google the structured data of the topics and profiles, and the pages Open Graph and X card tags: see
+> [Structured data and social tags](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/features/search-and-social-metadata.md).
+
+Add your site to the [Google Search Console](https://search.google.com/search-console) and look at the pages which Google reports.
+The URL parameters of Kunena (`start`, `limitstart`...) need no setting there: Google removed that tool in 2022.

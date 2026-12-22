@@ -36,7 +36,7 @@ not need to uninstall Kunena to upgrade it.
 
 The package installs the component, the library, the media files and the plugins of Kunena in one step.
 
-The steps after the installation (sample data, Kunena menu) are in [Installation K7.x](installation-k7-x.md).
+The steps after the installation (sample data, Kunena menu) are in [After the installation](installation-k7-x.md).
 
 ## Languages
 
@@ -47,7 +47,7 @@ Kunena comes in English. For another language:
 3. Install the Kunena language pack with the installer of Joomla.
 
 More about the language packs: [Install Languages](../../languages/install-languages.md). Some texts may still be in English
-when a translation is not complete. You can help to translate Kunena on [Crowdin](https://crowdin.com/project/kunena-forum).
+when a translation is not complete. You can help to translate Kunena on [Crowdin](https://crowdin.com/project/kunena-forum-7-1).
 
 ## After the installation
 

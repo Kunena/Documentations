@@ -14,10 +14,15 @@ errors.
 > [!WARNING]
 > Back up your database first. Fixing the issues removes items.
 
-![](images/diagnotics.jpg)
+![The diagnostics of Kunena 8.0](images/tool-diagnostics.webp)
 
-- Each check shows **TEST PASSED** or **TEST FAILED** with the number of issues.
-- For a failed test, click **FIX ISSUES** or **DELETE BROKEN ITEMS**.
+> [!K71]
+> Each check shows **TEST PASSED** or **TEST FAILED** with the number of issues. For a failed test, click **FIX ISSUES** or
+> **DELETE BROKEN ITEMS**.
+
+> [!K80]
+> The checks which found something are on top, under **Needs attention**. **Show items** lists what they found, **Fix** or
+> **Delete broken items** repairs it.
 
 Run it once, then from time to time. Some issues cannot be fixed automatically: then check the settings of the categories.
 

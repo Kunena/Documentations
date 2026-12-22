@@ -7,7 +7,7 @@ source: https://www.kunena.org/docs/en/manual/backend/tools/recount-statistics
 
 ***Backend -> Components -> Kunena Forum -> Tools -> Recount Statistics***
 
-![](images/recount_statistics.png)
+![Recount Statistics](images/tool-recount.webp)
 
 After many posts were deleted or moved, the statistics (the number of posts, of topics, of pages...) can be wrong.
 **Recount Statistics** fixes them. Choose what to recount (topic statistics, topic statistics for users, category

@@ -26,7 +26,7 @@ Sections are a special kind of category. The differences between sections and ca
 A section (parent *Top Level*) never has a parent. You can never write posts in a section or move topics into it. A category
 always has a parent: a section or another category. The hierarchy is: Section -> Category -> Sub-Category.
 
-![](images/section_category.png)
+![The section Main Forum with its categories Welcome Mat and Suggestion Box](images/categories.webp)
 
 "Child boards" are simply sub-categories. You can write posts in categories and sub-categories (at any depth), never in
 sections.
@@ -42,7 +42,7 @@ sections.
 - *Description* and *Category Header* are optional (see [Category Description](category-description.md)).
 - Click **Save & Close**
 
-![](images/create_section.png)
+![A new section: the parent is Top Level](images/new-section.webp)
 
 ### Create a new Category
 

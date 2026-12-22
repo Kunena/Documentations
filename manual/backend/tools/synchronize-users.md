@@ -7,7 +7,7 @@ source: https://www.kunena.org/docs/en/manual/backend/tools/synchronize-users
 
 ***Backend -> Components -> Kunena Forum -> Tools -> Synchronize Users***
 
-![](images/synchronize_users.png)
+![Synchronize Users](images/tool-syncusers.webp)
 
 Choose one or more actions and click **Sync**:
 

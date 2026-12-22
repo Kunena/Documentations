@@ -11,4 +11,4 @@ The Menu Manager lists problems in the Kunena menu items (legacy, conflicting an
 (**Fix Legacy**), or restores the default Kunena menu (**Restore Kunena Menu**). See also
 [Menu Issues](../../../troubleshooting/menu-issues.md) and [Menu Tips](../../../faq/kunena-menu.md).
 
-![](images/menu_manager623.png)
+![The Menu Manager](images/tool-menu.webp)

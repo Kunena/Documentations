@@ -8,7 +8,7 @@ source: https://www.kunena.org/docs/en/faq/pm-system
 ### Private part of a reply
 
 Kunena can add a private text to a reply. It was developed in 2014 for the forum of RocketTheme, when they moved from phpBB to
-Kunena. It is not a full private message system like uddeIM: it only lets you send someone a private note during a forum
+Kunena. It is not a full private message system: it only lets you send someone a private note during a forum
 discussion.
 
 The option is **Enable private message** in **Components > Kunena Forum > Configuration**:
@@ -25,19 +25,11 @@ When it is *Yes*, the editor of a logged-in user has a second tab, **Private mes
 
 Click **Reply** directly below the post of the user who must get the private note.
 
-![reply_to_horsti](images/reply_to_horsti.png)
-
 Write your post for everyone in the tab **Message**.
 
-![readable_for_all](images/readable_for_all.png)
+Write the private text in the tab **Private message**.
 
-Write the private text in the tab **Private message** (here, for the user horsti).
-
-![private_message](images/private_message.png)
-
-The result: the text outlined in red can only be read by the user you replied to and by the moderators.
-
-![private_message_result](images/private_message_result.png)
+The private text is shown above your post. It can only be read by the user you replied to and by the moderators.
 
 ### Real private messages
 
@@ -46,5 +38,5 @@ The result: the text outlined in red can only be read by the user you replied to
 > [Inbox](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/features/inbox.md).
 
 > [!K71]
-> **Kunena 7.1** has no private message system of its own. Use an integration such as uddeIM, Community Builder or JomSocial
-> (**Components > Kunena Forum > Plugins**).
+> **Kunena 7.1** has no private message system of its own. Use the integration with an extension which has one:
+> Community Builder, JomSocial or EasySocial (**Components > Kunena Forum > Plugins**).

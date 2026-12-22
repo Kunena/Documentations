@@ -5,8 +5,6 @@ source: https://www.kunena.org/docs/en
 
 # Basics
 
-### Chapter 1
-
 Discover what **Kunena** is all about and the core-concepts behind it.
 
 - [What is Kunena?](what-is-kunena.md)

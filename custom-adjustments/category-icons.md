@@ -21,9 +21,7 @@ category gets the **Default category icon** of the template (tab *Advanced*), or
 2. Enter the name of an icon, such as *house* or *alarm*. You can use the name of any SVG file in the folder
    `media/kunena/core/svg`, without `.svg`.
 
-![enter_name_of_svg](images/enter_name_of_svg.png)
-
-![own_svg](images/own_svg.png)
+![The field Category Icon](images/category-icon.webp)
 
 You can also add your own SVG files to this folder. Never replace an existing file: an upgrade of Kunena would overwrite it.
 
@@ -35,8 +33,6 @@ You can also add your own SVG files to this folder. Never replace an existing fi
 You can use the icons that your Joomla template provides (Cassiopeia includes Font Awesome). If it does not, set **Load
 External CDN Fontawesome = Yes** in the tab *Features* of the Kunena template: it loads Font Awesome 6. The icons are
 listed on [fontawesome.com](https://fontawesome.com/icons).
-
-![fontawesome_symbols](images/fontawesome_symbols.png)
 
 ### Your own images
 
@@ -85,8 +81,6 @@ Type *Fontawesome* or *Images - Legacy*). To show another image then, add:
   background-image: url("/media/kunena/category_images/own_icon_new.png");
 }
 ```
-
-![own_images](images/own_images.png)
 
 > [!WARNING]
 > Keep a copy of the code you put in `custom.scss`, and check it after each upgrade of Kunena.

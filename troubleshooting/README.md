@@ -5,8 +5,6 @@ source: https://www.kunena.org/docs/en/troubleshooting
 
 # Troubleshooting
 
-### Chapter 9
-
 In most cases **Kunena** works out of the box, but at times you may get a server error, a page that is not found or another problem. This chapter helps you find the cause.
 
 - [Not Found (404)](page-not-found.md): the forum or one of its pages gives a 404 error.

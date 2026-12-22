@@ -10,7 +10,7 @@ The Kunena menu is the bar of links across the top of the forum pages (Index, Re
 > [!TIP]
 > A link to the forum in any other menu must have the menu item type **System Links > Menu Item Alias**, pointing to the **Home Page** item in **Kunena Menu**. The installation of Kunena makes such a link, **Forum**, in the menu which holds the home page of your site. Trashed menu items can still cause problems: empty the trash of the menus too.
 
-![menu-item-alias](images/menu-item-alias.png)
+![The menu item type Menu Item Alias](images/menu-type-alias.webp)
 
 ## Solutions
 

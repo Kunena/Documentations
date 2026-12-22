@@ -34,8 +34,6 @@ There are two ways to do this:
 1. Open the user menu at the top of the forum and click **Announcements**.
 2. Click **Add New**.
 
-![](images/announcement_g332.png)
-
 #### Step 2
 
 1. Enter the **Title**.
@@ -46,12 +44,8 @@ There are two ways to do this:
 6. **Publish**: *Yes*.
 7. Click **Save**.
 
-![](images/add_new_8h77.png)
-
 The announcement is published and its short text is shown at the top of the forum. **Read More...** shows the short and the
 long text.
-
-![](images/announcement_bc434.png)
 
 ---
 
@@ -62,5 +56,3 @@ Click the announcement (or **Announcements** in the user menu) to open the list.
 1. Publish / Unpublish
 2. Edit
 3. Delete
-
-![](images/edit_announcement_77.png)

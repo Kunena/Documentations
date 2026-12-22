@@ -12,7 +12,7 @@ attachments, emoticons, ranks, templates, configuration, plugins, logs, mail que
 installed version of Kunena and the last update check, and offers to install the Kunena menu and the sample data when they
 are missing. The **Options** button of the toolbar opens the [Options](options.md).
 
-![](images/dashboard_33.png)
+![The dashboard of Kunena 8.0](images/dashboard.webp)
 
 > [!K80]
 > In Kunena 8.0 the dashboard is grouped in sections (*At a glance*, *Manage your forum*, *Settings*, *Maintenance*), has a

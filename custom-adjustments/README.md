@@ -5,6 +5,11 @@ source: https://www.kunena.org/docs/en/custom%20adjustments
 
 # Custom adjustments
 
-### Chapter 11
+Examples of how to change the look of the forum.
 
-Examples for individual adaptations.
+- [Category Icons](category-icons.md): another icon for each category.
+- [Own Topic Icons](own-topic-icons.md): your own set of icons for the topics.
+- [Template Overrides](template-overrides.md): change the HTML of a part of the forum.
+
+See also [Edit SCSS](../manual/backend/templates/edit-scss.md) for your own styles, and
+[Language Overrides](../languages/language-overrides.md) to change a text.

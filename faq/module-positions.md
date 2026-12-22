@@ -31,7 +31,5 @@ Go to **System > Site Templates** (or **Site Template Styles**), click **Options
 Open a page of the forum and add `?tp=1` to its address (`&tp=1` if the address already has a `?`), then press Enter. The page
 shows the module positions of your Joomla template and of Kunena.
 
-![](images/module_positions.png)
-
 > [!NOTE]
 > Set **Preview Module Positions** back to *Disabled* afterwards.

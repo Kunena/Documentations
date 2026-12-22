@@ -5,8 +5,7 @@ source: https://www.kunena.org/docs/en/faq/configuration-report
 
 # Configuration Report
 
-Kunena makes a summary of your system and of its settings: **Components > Kunena Forum > Tools > Report Configuration** (see
-[Report Configuration](../manual/backend/tools/report-configuration.md)). The report is BBCode text, ready to paste into a post
+Kunena makes a summary of your system and of its settings: **Components > Kunena Forum > Tools > Report Configuration**. The report is BBCode text, ready to paste into a post
 on the support forum of [kunena.org](https://www.kunena.org). It gives the helpers the details they need to understand your
 problem.
 

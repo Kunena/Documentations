@@ -21,7 +21,7 @@ source: https://www.kunena.org/docs/en/manual/backend/emoticons/new-emoticon
 3. Check **Emoticon Bar** to show it in the emoticon list of the editor
 4. **Save & Close**
 
-![](images/smiley_r43.png)
+![A new emoticon](images/new-emoticon.webp)
 
 > [!NOTE]
 > If several emoticons have the same code, the Emoticon Bar shows only one of them.

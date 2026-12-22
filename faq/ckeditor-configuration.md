@@ -33,8 +33,6 @@ Then go to **Components > Kunena Forum > Templates**, open your template, tab **
 **Set the name of the prefix to load a custom config file for CKeditor**. Empty the Joomla cache and the browser cache: the
 editor now uses your file.
 
-![](images/prefix.png)
-
 #### Use a different look (skins)
 
 Download a skin of CKEditor 4, unzip it, and copy its folder to `media/kunena/core/js/skins/`.
@@ -42,8 +40,6 @@ Download a skin of CKEditor 4, unzip it, and copy its folder to `media/kunena/co
 Then go to **Components > Kunena Forum > Templates**, open your template, tab **Bbcode**, and enter the name of the skin in
 **Set the name of the skin which needs to be used with CKeditor.** Empty the Joomla cache and the browser cache: the editor now
 uses the new skin.
-
-![](images/skin.png)
 
 **Sources:** most of these procedures come from the [CKEditor 4 documentation](https://ckeditor.com/docs/ckeditor4/latest/)
 and were adapted for Kunena. All credit goes to their authors.

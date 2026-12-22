@@ -31,7 +31,7 @@ The settings are in **Components > Kunena Forum > Configuration**:
 > [!K80]
 > Tab **Access and spam**, group **Captcha**.
 
-![](images/captcha_options_crypsis.png)
+![The group Captcha of Kunena 8.0](images/captcha.webp)
 
 **Display Captcha for:**
 

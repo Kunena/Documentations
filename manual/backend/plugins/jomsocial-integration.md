@@ -1,6 +1,5 @@
 ---
 order: 4
-source: https://www.kunena.org/docs/en/manual/backend/plugins/jomsocial-integration
 ---
 
 # JomSocial Integration
@@ -11,6 +10,13 @@ source: https://www.kunena.org/docs/en/manual/backend/plugins/jomsocial-integrat
 
 > [!NOTE]
 > Enable this plugin only if JomSocial is installed.
+
+> [!K71]
+> The plugin is in the package of Kunena 7.1.
+
+> [!K80]
+> Since Kunena 8.0 the plugin is an add-on, which you install yourself: see
+> [Add-ons for other extensions](README.md#add-ons-for-other-extensions).
 
 #### Details
 
@@ -28,3 +34,5 @@ Status - default: Disabled. Access - default: Public
 | Enable Private Messages | Yes |
 | Earn Points Limit | 0 |
 | Activity Stream Limit | 0 |
+
+![The settings of the plugin](images/jomsocial-settings.webp)

@@ -60,20 +60,16 @@ Keep the `id` of the existing icons: the topics store the id of their icon.
 Go to ***Components -> Kunena Forum -> Categories***, open a category and go to the tab **Category Settings**. Your folder
 is now listed in **Topic Icons**. Select it and save.
 
-![](images/select_own_icons.png)
+![The option Topic Icons of a category](images/topic-icons.webp)
 
 The topics of this category now show your icons.
-
-![result](images/result-521.png)
-
-![](images/icon_font_awesome.png)
 
 ## Make your icons the default
 
 In ***Components -> Kunena Forum -> Templates -> your template***, tab *Advanced*, enter the name of your folder in
 **Default Icon Set**.
 
-![](images/set_default.png)
+![The option Default Icon Set of a template](images/template-settings.webp)
 
 > [!NOTE]
 > This setting is only the default of the new categories. For the existing categories, select your folder in each

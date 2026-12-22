@@ -8,7 +8,7 @@ source: https://www.kunena.org/docs/en/faq/frequently-asked-questions
 ### What version of Kunena should I use (and does it matter what version of Joomla I use)?
 
 Use the latest stable version of Kunena: Kunena 7.1, for Joomla 5.4 and Joomla 6. Kunena 8.0 (for Joomla 6 and PHP 8.4 or later)
-is in beta: try it on a test site first. Kunena 6 and older are no longer supported. Download it from the
+is a release candidate: try it on a test site first. Kunena 6.4 is supported until 31 December 2026. Download it from the
 [Download page](https://www.kunena.org/download) of kunena.org, or from the [releases page](https://github.com/Kunena/Kunena-Forum/releases) on GitHub.
 
 If you use an older version of Kunena, upgrade to the latest version, and at the same time to the latest version of Joomla,
@@ -107,7 +107,7 @@ anything else. Think about the size: a big module takes a lot of room on the scr
 
 - Many things can be changed in the settings of the template: **Components > Kunena Forum > Templates**, then open the template.
   Agora (Kunena 8.0) has several styles and a light and a dark theme.
-- For your own CSS rules, use the file `custom.scss` of the template (see [Edit SCSS](edit-scss2.md)). It is kept when you
+- For your own CSS rules, use the file `custom.scss` of the template (see [Edit SCSS](../manual/backend/templates/edit-scss.md)). It is kept when you
   upgrade Kunena.
 - To find the classes of an element of the page, use the developer tools of your browser (F12).
 
@@ -120,7 +120,7 @@ See [Search engine optimisation (SEO)](seo.md).
 #### How do I register new users to my website and where should they log in?
 
 **Kunena is not responsible for the registration or the login of your users.** These are Joomla features (which extensions
-such as Community Builder or JomSocial may replace). If your users cannot register, check **Users > Manage > Options > Allow
+such as Community Builder, JomSocial or EasySocial may replace). If your users cannot register, check **Users > Manage > Options > Allow
 User Registration**. To show the login of Joomla in the forum, enable **Enable Joomla Login** in **Components > Kunena Forum >
 Plugins > Kunena - Joomla Integration**.
 

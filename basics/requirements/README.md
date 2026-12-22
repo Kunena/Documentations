@@ -7,19 +7,24 @@ source: https://www.kunena.org/docs/en/basics/requirements
 
 Kunena has few requirements. It runs on your local computer and on almost every web hosting provider.
 
-| | Kunena 7.1 (stable) | Kunena 8.0 (beta) |
+| | Kunena 7.1 (stable) | Kunena 8.0 (release candidate) |
 | --- | --- | --- |
 | Joomla | 5.4.12 or later, or 6.0.4, 6.1.4, 6.2.2 or later | 6.2.2 or later |
 | PHP | 8.3.0 or later (8.5 recommended) | 8.4.1 or later (8.5 recommended) |
 | MySQL | 8.0.16 or later (9.6 recommended) | 8.0.16 or later (9.6 recommended) |
 | MariaDB | 10.4 or later (12.2.3 recommended) | 10.6 or later (12.2.3 recommended) |
 
-The details, and the requirements of Kunena 7.0, are in [Requirements K7.x](requirements-k7-x.md). Kunena 6.x and older are no
-longer supported.
+Kunena 7.0 is replaced by Kunena 7.1: update to 7.1 (see [Upgrade](../upgrade/README.md)). Kunena 6.4 is supported until
+31 December 2026; older versions are no longer supported.
+
+The installer checks these versions and stops the installation when one is not met. Its message tells you which version is
+needed.
 
 > [!NOTE]
-> The installer checks these versions and stops the installation when one is not met. Its message tells you which version
-> is needed.
+> Each series (8.4, 11.4, 6.1...) has its own minimum release, so a recent release of an older series can pass where an early
+> release of a newer series does not: PHP 8.4 from 8.4.1, MySQL 8.4 from 8.4.2, MariaDB 11.4 and later from the release .2 (for
+> example 11.4.2 or 12.2.2). Joomla 5.0 to 5.3 and PHP 8.2 are not supported by Kunena 7.1, and Joomla 5 is not supported by
+> Kunena 8.0.
 
 ## PHP extensions
 

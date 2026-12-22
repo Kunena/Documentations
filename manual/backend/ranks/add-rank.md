@@ -26,13 +26,13 @@ folder with FTP or the file manager of your host.
 3. Enter the **Minimum Post Count** (the number of posts a user needs for this rank)
 4. **Save & Close**
 
-![](images/new_rank_2231.png)
+![A new rank for the users with 500 posts](images/new-rank.webp)
 
 #### Rank for Special Users
 
 Do the same steps, but instead of a minimum post count check **Special**.
 
-![](images/new_rank_22.png)
+![A new special rank](images/new-special-rank.webp)
 
 > [!NOTE]
 > A special rank must be assigned to the users (see [Edit User](../users/edit-user.md)).

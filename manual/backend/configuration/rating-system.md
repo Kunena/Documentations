@@ -18,16 +18,8 @@ Users can rate topics with stars. The rating must be allowed in the configuratio
 2. Allow ratings in the category: ***Categories -> (edit the category) -> (tab) Category Settings***, set **Allow rating**
    to *Yes*.
 
-![](images/allow_rating.png)
-
----
+![The option Allow rating of a category](images/allow-rating.webp)
 
 Users can then vote above the first message of a topic.
 
-![](images/rating.png)
-
----
-
 The result is shown in the rows of the topic lists (for example Recent Topics), before the topic is opened.
-
-![](images/r_result.png)

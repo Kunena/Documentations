@@ -5,8 +5,6 @@ source: https://www.kunena.org/docs/en/themes
 
 # Templates
 
-### Chapter 5
-
 The way your **Kunena** forum looks is controlled by its **template**. A Kunena template is not a Joomla site template: the forum is shown inside your Joomla site template (for example Cassiopeia), and the Kunena template draws the forum itself.
 
 ## The templates that come with Kunena

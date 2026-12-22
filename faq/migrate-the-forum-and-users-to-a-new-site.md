@@ -6,6 +6,7 @@ source: https://www.kunena.org/docs/en/faq/migrate-the-forum-and-users-to-a-new-
 # Migrate the forum and users to a new site
 
 This page moves the forum and its users from an existing Joomla site to a newly installed Joomla site, with phpMyAdmin.
+To import another forum, or Kunena 5 and older, use the Kunena Importer: see [Migration](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/migration/README.md).
 
 > [!WARNING]
 > Make a complete backup of both sites before you begin.
@@ -44,8 +45,6 @@ If the old site used another table prefix, select the imported tables and rename
 
 In the Joomla administrator go to **System > Maintenance > Database** and check the database. If it shows problems, click
 **Update Structure**.
-
-![](images/fix_database.png)
 
 Copy the folders `avatars` and `attachments` into `media/kunena` of the new site.
 

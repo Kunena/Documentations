@@ -11,17 +11,13 @@ source: https://www.kunena.org/docs/en/manual/backend/templates/edit-css
 - Select the template
 - Click **Edit CSS**
 
-![](images/edit_css.png)
+![Select the template and click Edit CSS](images/edit-css.webp)
 
 - Select `custom.css`
 - Click **Edit CSS**
 
-![](images/custom.css.png)
-
 - Enter your code
 - **Save** or **Save & Close**
-
-![](images/enter_code_and_save.png)
 
 - Empty the Joomla cache and the cache of your browser
 

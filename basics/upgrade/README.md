@@ -7,7 +7,7 @@ source: https://www.kunena.org/docs/en/basics/upgrade
 
 An upgrade of **Kunena** is installed like a new installation, with the installer of Joomla, over the version you have. You
 do not need to uninstall Kunena first: uninstalling Kunena 7 or later deletes the forum (see
-[Uninstall K7.x](../uninstall-kunena/uninstall-k7-x.md)).
+[Uninstall Kunena](../uninstall-kunena/README.md)).
 
 ## Preparation
 
@@ -28,7 +28,7 @@ The upgrade keeps the configuration, the categories, the moderators, the users, 
 It may change the structure of the database tables.
 
 Files of Kunena which you changed yourself are replaced by the new version: your changes are lost. Files which you added
-yourself stay. Put your changes in [template overrides](../../faq/template-overrides.md) instead.
+yourself stay. Put your changes in [template overrides](../../custom-adjustments/template-overrides.md) instead.
 
 ## Check your Joomla site
 
@@ -37,6 +37,8 @@ version of Kunena. Before you upgrade:
 
 1. Update Joomla to the latest version of its series.
 2. Update the other extensions, above all those which integrate with Kunena (Community Builder, EasySocial, JomSocial...).
+   For Kunena 8.0 the plugins which connect Kunena to them are add-ons: see
+   [Upgrade to Kunena 8.0](upgrade-k7-x.md#upgrade-from-kunena-71-to-kunena-80).
 3. Use a site template made for your version of Joomla (Bootstrap 5, such as Cassiopeia). If in doubt, ask the author of the
    template.
 4. If you use a third-party SEF extension and see problems after the upgrade, disable it to find out whether it is the cause.
@@ -50,12 +52,14 @@ version.
 | You have | Upgrade path |
 | --- | --- |
 | Kunena 7.0 or 7.1 | Install the latest Kunena 7.1. |
-| Kunena 6.4.5 or later | Install Kunena 7.1: see [Upgrade K7.x](upgrade-k7-x.md). |
+| Kunena 6.4.5 or later | Install Kunena 7.1: see [Upgrade to Kunena 7.1 or 8.0](upgrade-k7-x.md). |
 | Kunena 6.0 to 6.4.4 | First update to the latest Kunena 6.4, then to Kunena 7.1. |
-| Kunena 5.1 or 5.2 (Joomla 3) | First upgrade to Joomla 4 or 5 and Kunena 6.4, then to Kunena 7.1. |
-| Kunena 5.0 or older, FireBoard | First upgrade to Kunena 5.2 on Joomla 3 (through [Kunena 4.0.12](https://github.com/Kunena/Kunena-Forum/releases/tag/4.0.12) for Kunena 3.0 and older). |
+| Kunena 5.1 or 5.2 (Joomla 3) | Import the forum into a new site with Kunena 8.0: see [Migration](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/migration/README.md). Or first upgrade to Joomla 4 or 5 and Kunena 6.4, then to Kunena 7.1. |
+| Kunena 5.0 or older, FireBoard | Most versions can be imported too: see [Migration](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/migration/README.md#from-an-old-kunena). Or first upgrade to Kunena 5.2 on Joomla 3 (through [Kunena 4.0.12](https://github.com/Kunena/Kunena-Forum/releases/tag/4.0.12) for Kunena 3.0 and older). |
 
-Kunena 8.0 (beta) needs Joomla 6.2.2 or later: update Joomla first, then Kunena.
+To move another forum (phpBB, SMF, MyBB, vBulletin, bbPress...) to Kunena, see [Migration](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/migration/README.md).
+
+Kunena 8.0 (release candidate) needs Joomla 6.2.2 or later: update Joomla first, then Kunena.
 
 ## Upgrading
 

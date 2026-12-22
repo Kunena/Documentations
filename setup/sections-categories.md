@@ -17,9 +17,7 @@ Forum* or create a new section. Let us create a new section to learn the whole p
 - Go to ***Components -> Kunena Forum -> Categories***.
 - Click **New Category**.
 
-![](images/category_manager.png)
-
----
+![The list of the categories](images/categories.webp)
 
 On the tab **Category Name and Description**:
 
@@ -30,19 +28,9 @@ On the tab **Category Name and Description**:
   you want them, once you have seen where they show up in the forum.
 - Click **Save & Close**.
 
-![](images/create_section.png)
+![A new section: the parent is Top Level](images/new-section.webp)
 
----
-
-The new section is added to the list of categories in the backend:
-
-![](images/section_created.png)
-
----
-
-In the forum, the index page shows the *Name* and the *Description* of the new section:
-
-![](images/section_frontend.png)
+The new section is added to the list of categories in the backend. In the forum, the index page shows the *Name* and the *Description* of the new section, once it has a category.
 
 > [!K80]
 > In Kunena 8.0 an administrator can also create, edit and delete sections and categories from the forum itself, see
@@ -60,7 +48,7 @@ Now create the categories that go in this section:
   - WordPress Questions
   - Drupal Questions
 
-![](images/category_joomla.png)
+![A new category: the parent is the section](images/new-category.webp)
 
 The tab **Category Name and Description** also has:
 
@@ -85,7 +73,7 @@ this. Open the tab **Category Permissions**.
   > With the plugin *Kunena - ACL* enabled: **Rank**, a minimum rank to see, post and reply, see
   > [Access by rank](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/features/category-access-rank.md).
 
-![](images/access_level.png)
+![The access of a category with an access level](images/category-access-level.webp)
 
 With the access control type **User Groups** you get these settings:
 
@@ -102,7 +90,7 @@ With the access control type **User Groups** you get these settings:
 > **Public** means either everyone or only guests, depending on *Includes Child Groups*, as long as you have not changed
 > the *Guest User Group* in ***Users -> Manage -> Options***.
 
-![](images/user_groups.png)
+![The access of a category with user groups](images/category-access-groups.webp)
 
 For a category (not a section), both access control types also have **User Groups Allowed To Post** (who may start a new
 topic) and **User Groups Allowed To Reply**. They only apply to users who can already see the category. To let guests
@@ -130,7 +118,7 @@ The tab **Category Settings** (not shown for a section):
   > **Hide replies for guests**, **Users see only their own topics** (a helpdesk category) and **Close
   > inactive topics after (days)**.
 
-![](images/category_settings.png)
+![The tab Category Settings](images/category-settings.webp)
 
 The tab **Display Settings** chooses whether the category and its subcategories are shown on the category index. The tab
 **Moderation settings for this category** (once the category is saved) lists the moderators of the category.
@@ -145,14 +133,10 @@ The tab **Display Settings** chooses whether the category and its subcategories 
 - Make sure the categories are indented under their section.
 - Make sure the status of each category is published (a green check mark). If it is not, click the status icon.
 
-![](images/publish_categories.png)
-
 ## You've finished
 
-![](images/finish_categories.png)
-
-If you need more features, you can choose from many extensions made for Kunena in the
-[Joomla Extensions Directory](https://extensions.joomla.org/).
+Open the forum: its index shows the new section with the categories. For more features, see the [add-ons](../plugins/README.md)
+for Kunena.
 
 This tutorial first appeared at [OSTraining](https://www.ostraining.com/blog/joomla/kunena/) and all credit for the
 original text and images goes to its author. It has been updated for the current versions of Kunena.

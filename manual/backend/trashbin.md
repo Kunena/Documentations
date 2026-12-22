@@ -15,7 +15,5 @@ Deleted topics and messages go to the trashbin, where they can be restored.
    - **Restore items**: restores the deleted topics or messages
    - **Purge items**: deletes them permanently, after a confirmation
 
-![](images/trash_334.png)
-
 > [!WARNING]
 > Posts which a moderator deletes permanently in the frontend do not go to the trashbin and cannot be restored.

@@ -3,7 +3,7 @@ order: 2
 source: https://www.kunena.org/docs/en/basics/installation/installation-k7-x
 ---
 
-# Installation K7.x
+# After the installation
 
 This page describes the steps after the installation of Kunena 7.1, and what is different in Kunena 8.0. The installation
 itself is described in [Installation](README.md).
@@ -13,7 +13,7 @@ itself is described in [Installation](README.md).
 
 ## Install Kunena
 
-1. Check that your site meets the [requirements](../requirements/requirements-k7-x.md).
+1. Check that your site meets the [requirements](../requirements/README.md).
 2. Make a full backup.
 3. Install the Kunena package with **System > Install > Extensions**.
 4. Go to **Components > Kunena Forum > Dashboard**.

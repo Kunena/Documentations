@@ -17,18 +17,14 @@ source: https://www.kunena.org/docs/en/faq/polls
 2. Go to **Components > Kunena Forum > Categories**, open each category where you want polls, and set **Allow Polls** = *Yes*
    in the tab **Category Settings**.
 
-![](images/poll_setting.png)
+![The option Allow Polls of a category](images/allow-polls.webp)
 
 ### Create a poll (frontend)
 
 1. Create a new topic in a category where polls are allowed.
 2. Click the poll button of the editor.
 
-![](images/create_poll.png)
-
-A window opens.
-
-![](images/poll_options.png)
+A window opens:
 
 1. Enter a title for the poll.
 2. Add or remove options with the buttons of the window, and fill in the options.
@@ -36,9 +32,7 @@ A window opens.
 4. Confirm the window: you are back in the editor.
 5. Click **Submit** to post the topic.
 
-The poll is created.
-
-![](images/vote.png)
+The topic shows the poll above its first post.
 
 > [!NOTE]
 > The poll is not shown in the preview of the editor: it appears when the topic is saved. Once someone has voted, the author can

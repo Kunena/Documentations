@@ -11,14 +11,10 @@ source: https://www.kunena.org/docs/en/manual/backend/users/assign-moderator-s
 2. Select the user(s)
 3. Click **Actions** -> **Assign Moderator(s)** (a dialog opens)
 
-![](images/select_user.png)
-
 ##### Global moderators
 
 1. Select **Global Moderator**
 2. Click **Submit**
-
-![](images/assign_moderators.png)
 
 A global moderator can moderate in all categories.
 
@@ -26,8 +22,6 @@ A global moderator can moderate in all categories.
 
 1. Select the categories (hold *Ctrl* or *Shift* to select several)
 2. Click **Submit**
-
-![](images/category_moderator.png)
 
 A category moderator can moderate only in these categories.
 
