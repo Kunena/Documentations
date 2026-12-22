@@ -338,3 +338,24 @@ Deezer and Bluesky embeds, Link cards, Maps, Reactions, Bookmarks of messages, E
 to moderators for reports, Copy moderation actions to the User Actions Log, the Ban button on messages and Warnings with
 points. Each of them is described in
 [What is new in Kunena 8.0](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/README.md).
+
+### The mail templates of Joomla
+
+With **Use the mail templates of Joomla** (***E-mails and notifications -> Sending e-mails***, default: No) Kunena makes its e-mails
+from the mail templates of Joomla. They have a text and a modern HTML version.
+
+A new Joomla site has the mail format *Plaintext*: the HTML is then not sent, and you do not see it when you open a template. To show
+and send it:
+
+1. Go to ***System -> Mail Templates*** and click **Options**.
+2. Set **Mail Format** to *Both* and save.
+3. Open a template of Kunena: the field **HTML Body** is below the text.
+
+- *Both* sends the HTML, with the text for mail programs which do not show HTML. *HTML* sends the HTML, and hides the field of the
+  text.
+- The mail format counts for all mails which Joomla makes from a mail template, also those for a new password.
+- Joomla saves a changed template as a copy for one language, which does not change with an update of Kunena. Save a template only
+  when you want to change it. **Reset To Default HTML Body** puts the HTML of Kunena back in the field.
+
+More about the templates:
+[Mail templates of Joomla for the e-mails of the forum](https://github.com/Kunena/Kunena-Forum/blob/K8.0/docs/8.0/features/mail-templates.md).
